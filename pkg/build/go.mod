@@ -1,6 +1,6 @@
 module github.com/grafana/grafana/pkg/build
 
-go 1.23.1
+go 1.25.0
 
 // Override docker/docker to avoid:
 // go: github.com/drone-runners/drone-runner-docker@v1.8.2 requires
@@ -35,12 +35,12 @@ require (
 	go.opentelemetry.io/otel v1.33.0 // indirect; @grafana/grafana-backend-group
 	go.opentelemetry.io/otel/sdk v1.33.0 // indirect; @grafana/grafana-backend-group
 	go.opentelemetry.io/otel/trace v1.33.0 // indirect; @grafana/grafana-backend-group
-	golang.org/x/crypto v0.32.0 // indirect; @grafana/grafana-backend-group
-	golang.org/x/mod v0.22.0 // @grafana/grafana-backend-group
-	golang.org/x/net v0.33.0 // indirect; @grafana/oss-big-tent @grafana/partner-datasources
+	golang.org/x/crypto v0.52.0 // indirect; @grafana/grafana-backend-group
+	golang.org/x/mod v0.35.0 // @grafana/grafana-backend-group
+	golang.org/x/net v0.54.0 // indirect; @grafana/oss-big-tent @grafana/partner-datasources
 	golang.org/x/oauth2 v0.24.0 // @grafana/identity-access-team
-	golang.org/x/sync v0.10.0 // indirect; @grafana/alerting-backend
-	golang.org/x/text v0.21.0 // indirect; @grafana/grafana-backend-group
+	golang.org/x/sync v0.20.0 // indirect; @grafana/alerting-backend
+	golang.org/x/text v0.37.0 // indirect; @grafana/grafana-backend-group
 	golang.org/x/time v0.7.0 // indirect; @grafana/grafana-backend-group
 	google.golang.org/api v0.193.0 // @grafana/grafana-backend-group
 	google.golang.org/grpc v1.69.2 // indirect; @grafana/plugins-platform-backend
@@ -83,7 +83,7 @@ require (
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.57.0 // indirect
 	go.opentelemetry.io/otel/metric v1.33.0 // indirect
 	go.starlark.net v0.0.0-20230525235612-a134d8f9ddca // indirect
-	golang.org/x/sys v0.29.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
 	google.golang.org/genproto v0.0.0-20240820151423-278611b39280 // indirect; @grafana/grafana-backend-group
 	google.golang.org/genproto/googleapis/api v0.0.0-20241209162323-e6fa225c2576 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20241209162323-e6fa225c2576 // indirect
